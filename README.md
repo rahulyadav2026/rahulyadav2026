@@ -15,7 +15,6 @@
 
 ## 🚀 About Me
 - 🎓 **B.Tech in Computer Science**, GL Bajaj Institute of Technology and Management (2028)
-- 📊 CGPA: **7.5**
 - 💻 Practicing Data Structures and Algorithms in **C++**
 - 🌱 Learning Backend Development with **Node.js** and **Express.js**
 - 🎯 Goal: Become a skilled Software Developer
@@ -44,9 +43,6 @@
 |---|---|---|
 | [🎓 Student Management System](https://github.com/rahulyadav2026/student_management) | Responsive app to add, update, delete and search student records, with form validation | HTML, CSS, JavaScript |
 | 🩺 Diabetes Risk Assessment System | Estimates diabetes risk from personal and lifestyle inputs. For awareness only, not a medical diagnosis | Python, Pandas, NumPy, Scikit-learn |
-| [🐍 Python Applications](https://github.com/rahulyadav2026?tab=repositories) | Projects built to sharpen programming and problem solving | Python |
-
----
 
 ## 🏆 Achievements and Certifications
 - 💡 Solved **200+ problems** on LeetCode
